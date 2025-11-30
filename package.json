@@ -9,7 +9,7 @@
     "url": "https://github.com/Teassassin/visible-shape.git"
   },
   "license": "MIT",
-  "icon": "assets/icon.svg",
+  "icon": "assets/icon.png",
   "engines": {
     "vscode": "^1.80.0"
   },
